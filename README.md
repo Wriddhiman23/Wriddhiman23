@@ -3,7 +3,7 @@
   WRIDDHIMAN KANRAR · GITHUB PROFILE README
   Theme  : BLUE · Navy #0A1F44 · Royal #1D4ED8 · Electric #2563EB · Sky #60A5FA
   Repo   : Wriddhiman23/Wriddhiman23  (public · branch: main)
-  Assets : assets/banner.svg · assets/avatar.svg · assets/divider.svg · assets/owl-card.svg (from assets/owl.jpg)
+  Assets : assets/banner.svg · assets/pixel-avatar.svg · assets/divider.svg · assets/owl-card.svg (from assets/owl.jpg)
            assets/contributions-light.svg · assets/contributions-dark.svg
   Refresh: python3 scripts/update_contributions.py  (or the daily GitHub Action)
   ═══════════════════════════════════════════════════════════════════════════
@@ -32,7 +32,7 @@
 ## 🌊 About Me
 
 <p align="center">
-  <img src="assets/avatar.svg" alt="Portrait of Wriddhiman Kanrar against a blue studio backdrop, framed by a blue ring" width="160" />
+  <img src="assets/pixel-avatar.svg" alt="Pixel-art anime character with navy hair, blue eyes and a cobalt hoodie" width="160" />
 </p>
 
 I'm **Wriddhiman Kanrar** — a student developer who learns best by **building real, tested things**.
